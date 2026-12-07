@@ -1,0 +1,1 @@
+import{a as i}from"./D-wXmenM.js";var s;(function(a){a.Nsis="nsis",a.Msi="msi",a.Deb="deb",a.Rpm="rpm",a.AppImage="appimage",a.App="app"})(s||(s={}));async function t(a){return i("app","back-button",a)}export{s as BundleType,t as onBackButtonPress};
