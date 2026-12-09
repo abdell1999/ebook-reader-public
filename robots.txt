@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /read/
+Disallow: /test-storage
+Disallow: /design-system
+
+Sitemap: https://reader.abdell.dev/sitemap.xml
