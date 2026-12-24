@@ -1,0 +1,1 @@
+const c={bg:"#dfddd6"},e={bg:"#f4ecd8",text:"#5b4636"},f=(a,s)=>a==="sepia"&&!s?"img, svg image, video { filter: grayscale(1) !important; }":"",g=a=>a==="dark"?"#1a1a1a":a==="sepia"?c.bg:"#ffffff";export{e as C,g as c,f as p};
